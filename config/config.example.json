@@ -1,0 +1,12 @@
+{
+  "thresholds": {
+    "cpu_percent": 80,
+    "memory_percent": 85,
+    "disk_percent": 90
+  },
+  "monitoring": {
+    "check_interval_seconds": 60,
+    "log_file": "logs/monitor.log",
+    "top_processes_count": 5
+  }
+}
